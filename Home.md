@@ -9,6 +9,7 @@ Host multiple web projects from your laptop with one public URL.
 - [[Tunneling Options]] - ngrok, Cloudflare, etc.
 - [[Troubleshooting]] - Common issues
 - [[Security]] - Best practices
+- [[Example Use Cases]] - Real-world examples 
 
 ## What is Personal DevServer?
 
